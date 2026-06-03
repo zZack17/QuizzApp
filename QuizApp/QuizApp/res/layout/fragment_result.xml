@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#F5F5F5">
+
+    <!-- Trophée -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏆"
+        android:textSize="72sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Nom du joueur -->
+    <TextView
+        android:id="@+id/resultUsername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bravo Joueur !"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Thème et difficulté -->
+    <TextView
+        android:id="@+id/resultTheme"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sport • Facile"
+        android:textSize="14sp"
+        android:textColor="#757575"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Score -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ton score"
+        android:textSize="16sp"
+        android:textColor="#757575"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/resultScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 / 10"
+        android:textSize="56sp"
+        android:textStyle="bold"
+        android:textColor="#6200EE"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Message -->
+    <TextView
+        android:id="@+id/resultMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="18sp"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Bouton rejouer -->
+    <Button
+        android:id="@+id/playAgainButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Rejouer 🔄"
+        android:textSize="18sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#6200EE"/>
+
+</LinearLayout>

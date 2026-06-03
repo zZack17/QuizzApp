@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧠 SuperQuiz"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="#6200EE"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Teste tes connaissances !"
+            android:textSize="16sp"
+            android:textColor="#757575"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Pseudo -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ton pseudo"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/usernameEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entre ton pseudo..."
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@drawable/input_background"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Thème -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choisis un thème"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="12dp"/>
+
+        <RadioGroup
+            android:id="@+id/themeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="28dp">
+
+            <RadioButton
+                android:id="@+id/radioSport"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="⚽  Sport"
+                android:textSize="16sp"
+                android:checked="true"
+                android:buttonTint="#6200EE"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/radioGaming"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="🎮  Jeux Vidéo"
+                android:textSize="16sp"
+                android:buttonTint="#6200EE"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioButton
+                android:id="@+id/radioPopCulture"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="🎌  Pop Culture (Manga, Animé, Comics...)"
+                android:textSize="16sp"
+                android:buttonTint="#6200EE"/>
+        </RadioGroup>
+
+        <!-- Difficulté -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Niveau de difficulté"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="12dp"/>
+
+        <RadioGroup
+            android:id="@+id/difficultyGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="36dp">
+
+            <RadioButton
+                android:id="@+id/radioEasy"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🟢 Facile"
+                android:textSize="14sp"
+                android:checked="true"
+                android:buttonTint="#388e3c"/>
+
+            <RadioButton
+                android:id="@+id/radioMedium"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🟡 Moyen"
+                android:textSize="14sp"
+                android:buttonTint="#FF8800"/>
+
+            <RadioButton
+                android:id="@+id/radioHard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🔴 Difficile"
+                android:textSize="14sp"
+                android:buttonTint="#c62828"/>
+        </RadioGroup>
+
+        <!-- Bouton jouer -->
+        <Button
+            android:id="@+id/playButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="C'est parti ! 🚀"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#6200EE"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
